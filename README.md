@@ -17,4 +17,4 @@ Data is locked in PDF tables and cannot be analyzed directly.
 ## Usage
 1. Place PDF in `data/`
 2. Run `scripts/pdf_extractor.py`
-3. Output saved as `sales_from_pdf.csv`
+3. Output saved as `sales_from_pdf.csv`# 03_PDF_Data_Extractor
