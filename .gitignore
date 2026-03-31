@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+*.log
+
+# Ignore sensitive configs
+config.py
+
+# Optional: ignore large PDFs
+data/*.pdf
+
